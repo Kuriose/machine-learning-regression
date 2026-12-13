@@ -1,0 +1,16 @@
+# Seluruh isi data/ diabaikan KECUALI dua file data sumber (seed data),
+# karena semua file lain di folder ini dihasilkan otomatis oleh skrip pipeline.
+data/*
+!data/.gitkeep
+!data/wdi_complete_case.csv
+!data/wdi_country_only.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
